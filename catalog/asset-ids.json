@@ -1,0 +1,86 @@
+[
+  {
+    "name": "CombatIcon",
+    "asset_id": "119790082907803",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatImpactBurst.flipbook",
+    "asset_id": "130896236567912",
+    "note": "(Grid4x4, ~40 fps)",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatSmoke.flipbook",
+    "asset_id": "124293444845217",
+    "note": "(Grid4x4, ~20 fps)",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatImpactLines",
+    "asset_id": "83686556694541",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatCrescent",
+    "asset_id": "97947051048411",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatShockRing",
+    "asset_id": "109015529007876",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatShard",
+    "asset_id": "84370661807721",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatCompress",
+    "asset_id": "86775862346096",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatCrack",
+    "asset_id": "114628524704561",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatGust",
+    "asset_id": "125746207637071",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatInk",
+    "asset_id": "140532981458370",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  },
+  {
+    "name": "CombatFlare",
+    "asset_id": "71692383502526",
+    "note": "",
+    "source": "C:\\Users\\israe\\Documents\\RELICS\\vfx\\combat\\asset_ids.txt",
+    "runtime_permission_checked": false
+  }
+]

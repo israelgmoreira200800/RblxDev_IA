@@ -1,0 +1,82 @@
+[
+  {
+    "name": "RELICS live local file",
+    "path": "C:\\Users\\israe\\Documents\\RELICS\\RELICS_VisualSlice.rbxl",
+    "role": "primary",
+    "exists": true,
+    "bytes": 1153242,
+    "sha256": "6184a63ae5667829fe8e928949162a33267b8c356a5f9150f9ead13237ac268a",
+    "note": "Inspect open Studio instance before editing",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "Movement R15",
+    "path": "C:\\Users\\israe\\Downloads\\Advanced R15 Movement System.rbxl",
+    "role": "reference",
+    "exists": true,
+    "bytes": 935670,
+    "sha256": "3119a011d1c4e54c18763ddfda01c92cb6fcce2503c9200c7e2a3f49ad84b99b",
+    "note": "Inspect before reuse",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "Movement dynamic V4.1",
+    "path": "C:\\Users\\israe\\Downloads\\Advanced Dynamic Movement System V4.1 (1).rbxl",
+    "role": "reference",
+    "exists": true,
+    "bytes": 1106303,
+    "sha256": "0cded2e3ba6f0a8403dd66e7c613939c2fba2f2e6a2f13ae1f42ce03b268abf2",
+    "note": "Inspect before reuse",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "VFX showcase",
+    "path": "C:\\Users\\israe\\Downloads\\workspace\\place 16717535224 Mostrurio de VFX.rbxl",
+    "role": "reference",
+    "exists": true,
+    "bytes": 8280945,
+    "sha256": "86e5e711dc562fa16b701cc57964d098ee8c681db249cfb8bf5bcaf83e1e0e1d",
+    "note": "Inspect before reuse",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "VFX unius",
+    "path": "C:\\Users\\israe\\Downloads\\workspace\\place 91622488851967 uniusvfx.rbxl",
+    "role": "reference",
+    "exists": true,
+    "bytes": 806324,
+    "sha256": "a88c2e53792afc8ad1d444c3393759a0822751bbcb59fdf95e5c709e97aca9f6",
+    "note": "Inspect before reuse",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "Training fields",
+    "path": "C:\\Users\\israe\\Downloads\\workspace\\place 139672975399069 Campos de Treinamento.rbxl",
+    "role": "reference",
+    "exists": true,
+    "bytes": 3323479,
+    "sha256": "e57d6f025b74b6c7580b55cb1010988c222e2adb0bf176bb0d39742a515e2cde",
+    "note": "Inspect before reuse",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "rickdev",
+    "path": "C:\\Users\\israe\\Downloads\\rickdev.rbxl",
+    "role": "reference",
+    "exists": true,
+    "bytes": 4309624,
+    "sha256": "a534327fe49668b7db65d991fea208d3381045f12f9f4d96fda41b1212559821",
+    "note": "Origin and permission unverified",
+    "inspection": "filename and file hash only; DataModel review pending"
+  },
+  {
+    "name": "Combat VFX pack",
+    "path": "C:\\Users\\israe\\Downloads\\100+ Combat VFX Pack.rbxm",
+    "role": "reference",
+    "exists": true,
+    "bytes": 259669,
+    "sha256": "28f5b3870b61c96a6dfe03810b0263a288b3517adcd7d1e2acf90f2d2b835f7b",
+    "note": "Origin and permission unverified; inspect scripts",
+    "inspection": "filename and file hash only; DataModel review pending"
+  }
+]
