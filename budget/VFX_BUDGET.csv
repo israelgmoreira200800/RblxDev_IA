@@ -1,0 +1,5 @@
+ability,phase,emitter_count,peak_particles,beam_count,trail_count,mesh_parts,lights,duration_s,client_frame_ms_p95,server_frame_ms_p95,device,players,measured,status
+base_m1,contact,,,,,,,,,,,false,style_guide_target_under_12_particles_and_3_trails
+echo_relic,cast,,,,,,,,,,,false,pending_baseline
+penumbra_z,cast,,,,,,,,,,,false,pending_baseline
+penumbra_x,cast,,,,,,,,,,,false,pending_baseline
