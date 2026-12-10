@@ -1,0 +1,11 @@
+case,mode,steps,expected,evidence,status
+base_m1_disabled,Server & Clients,Disable relic then execute full M1-M5 combo,Existing damage hitboxes movement and animations remain,client/server logs plus capture,not_run
+ability_miss,Server & Clients,Activate ability and miss,No target or damage from ability,server health before/after,not_run
+ability_hit,Server & Clients,Activate ability and hit one target,Exactly one server-confirmed effect and correct credit,server health/credit log,not_run
+two_targets,Server & Clients,Hit near two targets,Only intended server-confirmed target receives result,server health both targets,not_run
+cooldown_spam,Server & Clients,Press activation repeatedly,No duplicate cast or damage,server events and health,not_run
+interrupt,Server & Clients,Interrupt charge or combo mid-action,State animation VFX camera and timers clean up,recording plus Output,not_run
+death_respawn,Server & Clients,Die during active effect then respawn,No retained state connection effect or camera lock,Output and character state,not_run
+two_clients,Server & Clients,Cast concurrently on two clients,Each observer sees effect and server damage occurs once,server health and two captures,not_run
+mobile_input,Device Simulator,Use touch controls on compact viewport,Movement ability and camera controls do not overlap,device screenshot,not_run
+low_graphics,Client,Repeat effect with low graphics quality,Readable silhouette and acceptable frame time,profiler capture and device,not_run
